@@ -18,27 +18,104 @@
 
 <body>
   <header>
-    
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="img/logo.png" width="100px" alt="Logo" /></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Promoção</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Console</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#">Jogos</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="login.html">Login</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="O que deseja buscar?" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
+      </form>
+    </div>
+  </div>
+</nav>
   </header>
 
   <main>
-
-
-
     <section id="section-banners" class="container-fluid">
-
-      
-
+          <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-slide-to="0">
+                  <img src="./img/banner1.PNG" 
+                  class="d-block w-100" 
+                  alt="venha compra na nossa loja">
+                </div>
+               <div class="carousel-item" data-slide-to="1">
+                <img 
+                  src="./img/banner2.PNG" 
+                  class="d-block w-100" 
+                  alt="Promoção de produtos"
+                  >
+               </div>
+               <div class="carousel-item" data-slice-to="2">
+                <img 
+                  src="./img/banner3.PNG" 
+                  class="d-block w-100" 
+                  alt="Várias novidades de Produtos">
+               </div>
+             </div>  
+         </div>
+          <button class="carousel-control-prev" type="button"             data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+    </div>
     </section>
     <section id="section-vendidos" class="container-fluid">
 
       <h2>OS MAIS VENDIDOS</h2>
-
-     
+      <div class="card-group">
+        <div class="card">
+          <img src="./img/jogo1.PNG" class="card-img-top" alt="Descrição da foto">
+          <div class="class-body">
+            <h5 class="card-tittle"> Jogo 1</h5>
+            <p class="card-text">Jogo do Ano</p>
+            <p class="preco"> RS 182,00</p>
+            <a href="btn btn-primary" href="" role="button">Comprar</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="./img/jogo2.PNG" class="card-img-top" alt="Descrição da foto">
+          <div class="class-body">
+            <h5 class="card-tittle"> Jogo 2</h5>
+            <p class="card-text">segundo melhor jogo do Ano</p>
+            <p class="preco"> RS 182,00</p>
+            <a href="btn btn-primary" href="" role="button">Comprar</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="./img/jogo3.PNG" class="card-img-top" alt="Descrição da foto">
+          <div class="class-body">
+            <h5 class="card-tittle"> Jogo 1</h5>
+            <p class="card-text">Terceiro jogo do Ano</p>
+            <p class="preco"> RS 182,00</p>
+            <a href="btn btn-primary" href="" role="button">Comprar</a>
+          </div>
+        </div>
+      </div>
     </div>
     </section>
-
-
   </main>
 
   <footer>
